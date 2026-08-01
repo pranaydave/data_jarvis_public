@@ -9,7 +9,7 @@ Here we build an AI Agent Team for machine learning, watch how specialized AI ag
 You can try this out on https://datajarvis.ai
 
 ## Architecture
-![Architecture Diagram](./images/architecture.jpg)
+![Architecture Diagram](./images/architecture.png)
 
 
 ## Supervisor Agent
